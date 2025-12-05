@@ -1,0 +1,598 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\entity\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\entity\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\viewmodels\\subcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\viewmodels\\subcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\viewmodels\\reviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\viewmodels\\reviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\services\\subcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\services\\subcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\isubcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\isubcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\isubcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\isubcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\entity\\subcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\entity\\subcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\entity\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\entity\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\entity\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\entity\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\data\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\data\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\data\\subcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\data\\subcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\data\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\data\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\data\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\data\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\data\\connectioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\data\\connectioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\data\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\data\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|c:\\users\\melca\\desktop\\bookz\\template\\template\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EFD9225-E829-441D-B8EA-4FBB14C406D7}|Template\\Template.csproj|solutionrelative:template\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Program.cs",
+              "RelativeDocumentMoniker": "Template\\Program.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Program.cs",
+              "RelativeToolTip": "Template\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwFsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:31:56.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\UserViewModel.cs",
+              "RelativeDocumentMoniker": "Template\\ViewModels\\UserViewModel.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\UserViewModel.cs",
+              "RelativeToolTip": "Template\\ViewModels\\UserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:31:42.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SubcategoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\SubcategoryViewModel.cs",
+              "RelativeDocumentMoniker": "Template\\ViewModels\\SubcategoryViewModel.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\SubcategoryViewModel.cs",
+              "RelativeToolTip": "Template\\ViewModels\\SubcategoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:31:32.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\ReviewViewModel.cs",
+              "RelativeDocumentMoniker": "Template\\ViewModels\\ReviewViewModel.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\ReviewViewModel.cs",
+              "RelativeToolTip": "Template\\ViewModels\\ReviewViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:31:25.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "Template\\ViewModels\\ProductViewModel.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\ProductViewModel.cs",
+              "RelativeToolTip": "Template\\ViewModels\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:31:17.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\CategoryViewModel.cs",
+              "RelativeDocumentMoniker": "Template\\ViewModels\\CategoryViewModel.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\ViewModels\\CategoryViewModel.cs",
+              "RelativeToolTip": "Template\\ViewModels\\CategoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:31:11.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Template\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\ProductService.cs",
+              "RelativeToolTip": "Template\\Services\\ProductService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAnwEYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:26:04.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Template\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:25:18.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Template\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Template\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAMwGIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:28:14.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\Review.cs",
+              "RelativeDocumentMoniker": "Template\\Entity\\Review.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\Review.cs",
+              "RelativeToolTip": "Template\\Entity\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:23:02.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISubcategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\ISubcategoryService.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\ISubcategoryService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\ISubcategoryService.cs",
+              "RelativeToolTip": "Template\\Interfaces\\ISubcategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:25:40.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ISubcategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\ISubcategoryRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\ISubcategoryRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\ISubcategoryRepository.cs",
+              "RelativeToolTip": "Template\\Interfaces\\ISubcategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:25:37.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IReviewService.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\IReviewService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IReviewService.cs",
+              "RelativeToolTip": "Template\\Interfaces\\IReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:25:33.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Template\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:25:43.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Template\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:25:46.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Template\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Template\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:25:50.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "Template\\Services\\ReviewService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\ReviewService.cs",
+              "RelativeToolTip": "Template\\Services\\ReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:26:15.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SubcategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\SubcategoryService.cs",
+              "RelativeDocumentMoniker": "Template\\Services\\SubcategoryService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\SubcategoryService.cs",
+              "RelativeToolTip": "Template\\Services\\SubcategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:26:49.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Template\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Services\\UserService.cs",
+              "RelativeToolTip": "Template\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:27:09.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IReviewRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IReviewRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\IReviewRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IReviewRepository.cs",
+              "RelativeToolTip": "Template\\Interfaces\\IReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:25:29.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Template\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:24:59.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "Template\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:23:50.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "Template\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:23:41.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\User.cs",
+              "RelativeDocumentMoniker": "Template\\Entity\\User.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\User.cs",
+              "RelativeToolTip": "Template\\Entity\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:23:17.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Subcategory.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\Subcategory.cs",
+              "RelativeDocumentMoniker": "Template\\Entity\\Subcategory.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\Subcategory.cs",
+              "RelativeToolTip": "Template\\Entity\\Subcategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:23:11.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\Product.cs",
+              "RelativeDocumentMoniker": "Template\\Entity\\Product.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\Product.cs",
+              "RelativeToolTip": "Template\\Entity\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:21:10.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\Category.cs",
+              "RelativeDocumentMoniker": "Template\\Entity\\Category.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Entity\\Category.cs",
+              "RelativeToolTip": "Template\\Entity\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:21:01.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Data\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\UserRepository.cs",
+              "RelativeToolTip": "Template\\Data\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:30:07.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SubcategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\SubcategoryRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Data\\SubcategoryRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\SubcategoryRepository.cs",
+              "RelativeToolTip": "Template\\Data\\SubcategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:29:16.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReviewRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\ReviewRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Data\\ReviewRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\ReviewRepository.cs",
+              "RelativeToolTip": "Template\\Data\\ReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:28:50.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Data\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\ProductRepository.cs",
+              "RelativeToolTip": "Template\\Data\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:28:40.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ConnectionContext.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\ConnectionContext.cs",
+              "RelativeDocumentMoniker": "Template\\Data\\ConnectionContext.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\ConnectionContext.cs",
+              "RelativeToolTip": "Template\\Data\\ConnectionContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:20:32.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Template\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Template\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:27:28.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Template\\Data\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\melca\\Desktop\\Bookz\\Template\\Template\\Data\\CategoryRepository.cs",
+              "RelativeToolTip": "Template\\Data\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:19:25.039Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
